@@ -59,6 +59,7 @@ jobs:
             -destination "id=$DEVICE" -resultBundlePath result.xcresult
       - name: Check the saved video
         run: |
+          xcrun simctl bootstatus "$DEVICE" -b
           FILE="$(xcrun simctl get_app_container "$DEVICE" com.vidsave.app data)/Documents/clip.mp4"
           ffprobe -v error -show_entries stream=codec_name,duration -of csv "$FILE" | tee tracks.txt
           grep -q h264 tracks.txt && grep -q aac tracks.txt
