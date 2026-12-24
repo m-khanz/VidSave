@@ -46,6 +46,7 @@
 			isa = PBXGroup;
 			children = (
 				A10000000000000000000003 /* iosApp */,
+				A10000000000000000000021 /* iosAppUITests */,
 				A10000000000000000000002 /* Info.plist */,
 				A10000000000000000000012 /* Python.xcframework */,
 				A10000000000000000000009 /* Products */,
@@ -56,6 +57,7 @@
 			isa = PBXGroup;
 			children = (
 				A10000000000000000000001 /* VidSave.app */,
+				A10000000000000000000020 /* iosAppUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -104,6 +106,7 @@
 			projectRoot = "";
 			targets = (
 				A1000000000000000000000A /* iosApp */,
+				A10000000000000000000025 /* iosAppUITests */,
 			);
 		};
 
@@ -192,6 +195,54 @@
 		};
 		A1000000000000000000000C = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000010, A10000000000000000000011); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
 		A1000000000000000000000D = {isa = XCConfigurationList; buildConfigurations = (A1000000000000000000000E, A1000000000000000000000F); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A10000000000000000000020 /* iosAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iosAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000021 /* iosAppUITests */ = {isa = PBXFileSystemSynchronizedRootGroup; path = iosAppUITests; sourceTree = "<group>"; };
+		A10000000000000000000022 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A10000000000000000000023 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = A1000000000000000000000B /* Project object */; proxyType = 1; remoteGlobalIDString = A1000000000000000000000A; remoteInfo = iosApp; };
+		A10000000000000000000024 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = A1000000000000000000000A /* iosApp */; targetProxy = A10000000000000000000023 /* PBXContainerItemProxy */; };
+		A10000000000000000000025 /* iosAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000028;
+			buildPhases = (
+				A10000000000000000000022 /* Sources */,
+			);
+			buildRules = ();
+			dependencies = (
+				A10000000000000000000024 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A10000000000000000000021 /* iosAppUITests */,
+			);
+			name = iosAppUITests;
+			productName = iosAppUITests;
+			productReference = A10000000000000000000020 /* iosAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		A10000000000000000000026 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vidsave.app.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = iosApp;
+			};
+			name = Debug;
+		};
+		A10000000000000000000027 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vidsave.app.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = iosApp;
+			};
+			name = Release;
+		};
+		A10000000000000000000028 = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000026, A10000000000000000000027); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
 	};
 	rootObject = A1000000000000000000000B /* Project object */;
 }
